@@ -1,0 +1,7 @@
+private/
+.venv/
+__pycache__/
+.pytest_cache/
+dados/
+pacote*.json
+adulterado*.json
